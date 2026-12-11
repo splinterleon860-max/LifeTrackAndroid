@@ -25,7 +25,7 @@ jobs:
         with:
           packages: 'platform-tools'
       - name: Build debug APK
-        run: gradle --no-daemon assembleDebug
+     - run: gradle --no-daemon assembleDebug --stacktrace --info
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
